@@ -1,3 +1,4 @@
 Git is a version control system.
 Git helps developers collaborate.
 Git tracks changes to files.
+Git makes collaboration easier.
