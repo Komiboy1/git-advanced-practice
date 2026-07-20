@@ -1,4 +1,3 @@
-Git is a version control system.
-Git helps developers collaborate.
+Git is a distributed and popular version control system.
+Git helps developers work together.
 Git tracks changes to files.
-Git makes collaboration easier.
